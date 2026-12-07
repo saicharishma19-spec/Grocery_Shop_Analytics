@@ -104,3 +104,8 @@ This project provided practical experience in using Microsoft Excel for data ana
 By analysing grocery shop transactions, I learned how to calculate sales, purchase costs, gross profit and profit margins, compare product performance, analyse monthly trends, and present findings through charts and a dashboard.
 
 This project demonstrates my foundational skills in Excel-based data analysis and business insight generation.
+
+## Project Dashboard
+
+![Grocery Shop Analytics Dashboard]
+(screenshots/dashboard.png)
