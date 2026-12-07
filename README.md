@@ -107,5 +107,4 @@ This project demonstrates my foundational skills in Excel-based data analysis an
 
 ## Project Dashboard
 
-![Grocery Shop Analytics Dashboard]
-(https://github.com/saicharishma19-spec/Grocery_Shop_Analytics/blob/main/screenshots/dashboard.png?raw=true)
+![Grocery Shop Analytics Dashboard](https://github.com/saicharishma19-spec/Grocery_Shop_Analytics/blob/main/screenshots/dashboard.png?raw=true)
