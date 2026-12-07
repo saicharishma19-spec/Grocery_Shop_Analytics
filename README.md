@@ -108,4 +108,4 @@ This project demonstrates my foundational skills in Excel-based data analysis an
 ## Project Dashboard
 
 ![Grocery Shop Analytics Dashboard]
-(screenshots/dashboard.png)
+(./screenshots/dashboard.png)
